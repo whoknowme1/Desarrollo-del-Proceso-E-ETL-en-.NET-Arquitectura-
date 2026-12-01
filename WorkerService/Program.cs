@@ -37,6 +37,9 @@ builder.Services.AddSingleton<ExtractionService>();
 builder.Services.AddSingleton<IStagingWriter, JsonStagingWriter>();
 builder.Services.AddSingleton<IDimensionLoader, SqlDimensionLoader>();
 builder.Services.AddSingleton<DimensionLoadService>();
+builder.Services.AddSingleton<IFactLoader, SqlFactLoader>();
+builder.Services.AddSingleton<FactLoadService>();
+
 
 var host = builder.Build();
 
